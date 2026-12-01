@@ -1,16 +1,16 @@
 Caixa: 25223 imóveis em 1277 cidades
-Detran-BA: 1549 lotes
-Superbid: 16177 lotes abertos de 16241 coletados
-Leilão Imóvel: 941
-Mega Leilões: 809
-u_copart.txt: 14494 lotes abertos
-u_freitas.txt: 1404 lotes abertos
-u_sodre.txt: 1697 lotes abertos
-u_vip.txt: 2352 lotes abertos
-u_zuk.txt: 1023 lotes abertos
-Agenda detranms: 5 eventos
-Agenda detransp: 5 eventos
-Agenda pncp: 172 eventos
-Agenda: 261 leilões, 11406 lotes informados
-Não localizados no mapa: 35 [(('Sem Informação', 'SI'), 12), (('Não Informando', 'NI'), 7), (('', 'NA'), 5), (('Rio De Janeiro', 'NA'), 2), (('Fazenda Nova', 'PR'), 2)]
-OK: /home/claude/radar-leiloes/radar-leiloes.html (4571 KB) · 65669 lotes · dados de 23/11/2026
+Detran-BA: 1437 lotes
+Superbid: 8910 lotes abertos de 16241 coletados
+Leilão Imóvel: 693
+Mega Leilões: 563
+u_copart.txt: 12830 lotes abertos
+u_freitas.txt: 304 lotes abertos
+u_sodre.txt: 358 lotes abertos
+u_vip.txt: 19 lotes abertos
+u_zuk.txt: 594 lotes abertos
+Agenda detranms: 0 eventos
+Agenda detransp: 12 eventos
+Agenda pncp: 129 eventos
+Agenda: 199 leilões, 10090 lotes informados
+Não localizados no mapa: 25 [(('Sem Informação', 'SI'), 9), (('Não Informando', 'NI'), 7), (('', 'NA'), 3), (('Rio De Janeiro', 'NA'), 2), (('QUEIMADAS', 'CE'), 1)]
+OK: /home/claude/radar-leiloes/radar-leiloes.html (3398 KB) · 50931 lotes · dados de 01/12/2026
