@@ -5,6 +5,7 @@ CONTRASTE
 MAPA DO SITE
 ENTRAR COM GOV.BR
 
+
 SOBRE
 VEÍCULOS
 HABILITAÇÃO
@@ -21,27 +22,75 @@ Como você avalia este serviço?
 
 ☆
 
-☆
+ 
 
 ☆
 
+ 
+
 ☆
+
+ 
+
+☆
+
+ 
 
 ☆
 
 O QUE É?
 
-O Calendário de Leilões apresenta informações simplificadas que auxiliam na busca de leilões por município e data. Todas as pessoas que desejam participar dos leilões organizados pelo Departamento Estadual de Trânsito (DETRAN/MG), devem fazer a leitura do edital.
+O Calendário de Leilões apresenta informações simplificadas que auxiliam na busca de leilões por município e data. Todas as pessoas que desejam participar dos leilões organizados pelo Departamento Estadual de Trânsito (DETRAN/MG), devem fazer a leitura do edital. 
 
-Em caso de leilão com mais de um edital, as informações do calendário vão abranger todo o período do evento. Para verificar datas precisas como período de visitação em cada pátio, entre outras, o edital deverá ser consultado.
+Em caso de leilão com mais de um edital, as informações do calendário vão abranger todo o período do evento. Para verificar datas precisas como período de visitação em cada pátio, entre outras, o edital deverá ser consultado. 
 
 Todos os leilões do DETRAN/MG são realizados on-line.
 
-Para participar é necessário ter cadastro no sistema de Leilões. Caso já tenha se cadastrado no sistema, basta se autenticar com CPF e senha.
+Para participar é necessário ter cadastro no sistema de Leilões. Caso já tenha se cadastrado no sistema, basta se autenticar com CPF e senha.
 
 CALENDÁRIO
 
 As informações dos leilões são exibidas em ordem decrescente de data:
+
+PASSOS
+
+Edital nº 2011/2026
+
+Data: 15 a 17/02/2027.
+Hora: 10h do dia 15/02/2027 às 17h do dia 17/02/2027.
+Quantidade de Veículos: 11.
+Pátio: Auto Socorro Cardoso.
+Visita ao Pátio: 12/02/2027 - 13h às 17h.
+
+PASSOS
+
+Edital nº 1922/2026
+
+Data: 25 a 27/01/2027.
+Hora: 10h do dia 25/01/2027 às 15h do dia 27/01/2027.
+Quantidade de Veículos: 23.
+Pátio: Auto Socorro G3.
+Visita ao Pátio: 22/01/2027 - 13h às 17h.
+
+SÃO SEBASTIÃO DO PARAÍSO
+
+Edital nº 2009/2026
+
+Data: 19 a 21/01/2027.
+Hora: 08h do dia 19/01/2027 às 15h do dia 21/01/2027.
+Quantidade de Veículos: 12.
+Pátio: Brutus Guincho.
+Visita ao Pátio: 18/01/2027 - 08h às 12h e 14h às 18h.
+
+SÃO SEBASTIÃO DO PARAÍSO
+
+Edital nº 2008/2026
+
+Data: 19 a 21/01/2027.
+Hora: 08h do dia 19/01/2027 às 17h do dia 21/01/2027.
+Quantidade de Veículos: 22.
+Pátio: Toncar Guincho.
+Visita ao Pátio: 18/01/2027 - 08h às 12h e 14h às 18h.
 
 MUZAMBINHO
 
@@ -52,6 +101,16 @@ Hora: 10h do dia 18/01/2027 às 17h do dia 20/01/2027.
 Quantidade de Veículos: 19.
 Pátio: Novo Rumo.
 Visita ao Pátio: 15/01/2027 - 09h às 12h e 14h às 17h.
+
+PIRAPORA 
+
+Edital nº 1640/2026
+
+Data: 18 a 22/01/2027.
+Hora: 08h do dia 18/01/2027 às 18h do dia 22/01/2027.
+Quantidade de Veículos: 75.
+Pátio: Pirapora Remoção e Guarda de Veículos Ltda.
+Visita ao Pátio: 11 a 14/01/2027 - 08h às 12h e 14h às 17h.
 
 MONTES CLAROS
 
@@ -128,7 +187,7 @@ ALPINÓPOLIS
 Edital nº 1934/2026
 
 Data: 12 a 14/01/2027.
-Hora: 10h do dia 12/01/2027 às 16h do dia 14/01/2027.
+Hora: 10h do dia 12/01/2027 às 16h do dia 14/01/2027.
 Quantidade de Veículos: 30.
 Pátio: Auto Socorro Ventania.
 Visita ao Pátio: 11/01/2027 - 10h às 12h e 14h às 17h.
@@ -153,6 +212,16 @@ Quantidade de Veículos: 40.
 Pátio: Auto Vale Resgate.
 Visita ao Pátio: 05 a 06/01/2027 - 09h às 12h e 13h às 16h.
 
+GUAXUPÉ
+
+Edital nº 1950/2026
+
+Data: 11 a 13/01/2027.
+Hora: 10h do dia 11/01/2027 às 17h do dia 13/01/2027.
+Quantidade de Veículos: 33.
+Pátio: Auto Socorro Guedes.
+Visita ao Pátio: 08/01/2027 - 09h às 12h e 14h às 17h.
+
 MACHADO
 
 Edital nº 1946/2026
@@ -173,15 +242,45 @@ Quantidade de Veículos: 375.
 Pátio: MOC Pátio.
 Visita ao Pátio: 07 a 08/01/2027 - 09h às 12h e 13h às 16h.
 
+MURIAÉ
+
+Edital nº 1952/2026
+
+Data: 11 a 13/01/2027.
+Hora: 08h do dia 11/01/2027 às 17h do dia 13/01/2027.
+Quantidade de Veículos: 60.
+Pátio: Pátio de Veículos Muriaé Ltda.
+Visita ao Pátio: 07 a 08/01/2027 - 08h às 17h.
+
+POÇOS DE CALDAS
+
+Edital nº 2029/2026
+
+Data: 08/01/2027.
+Hora: 08:30h do dia 08/01/2027 às 17h do dia 08/01/2027.
+Quantidade de Veículos: 26.
+Pátio: Auto Socorro Coelho e Azevedo.
+Visita ao Pátio: 06 a 07/01/2027 - 09h às 12h e 13h às 16h.
+
 TAIOBEIRAS
 
-Edital nº 1973/2026 | Errata Edital nº 1973/2026
+Edital nº 1973/2026 | Errata Edital nº 1973/2026
 
 Data: 08/01/2027.
 Hora: 08h do dia 08/01/2027 às 18h do dia 08/01/2027.
 Quantidade de Veículos: 50.
 Pátio: Garagem e Reboque Garra de Aguia.
 Visita ao Pátio: 06 a 07/01/2027 - 09h às 12h e 13h às 16h.
+
+ALMENARA
+
+Edital nº 1959/2026
+
+Data: 07/01/2027.
+Hora: 08h do dia 07/01/2027 às 18h do dia 07/01/2027.
+Quantidade de Veículos: 24.
+Pátio: W2 Remoções.
+Visita ao Pátio: 05 a 06/01/2027 - 09h às 12h e 13h às 16h.
 
 JAÍBA
 
@@ -202,6 +301,16 @@ Hora: 08h do dia 06/01/2027 às 18h do dia 06/01/2027.
 Quantidade de Veículos: 95.
 Pátio: Veredas.
 Visita ao Pátio: 28 a 29/12/2026 - 09h às 12h e 13h às 16h.
+
+DIVINO
+
+Edital nº 1939/2026
+
+Data: 04 a 08/01/2027.
+Hora: 08h do dia 04/01/2027 às 17h do dia 08/01/2027.
+Quantidade de Veículos: 36.
+Pátio: Divino.
+Visita ao Pátio: 28 a 30/12/2026 - 08h às 17h.
 
 JUIZ DE FORA
 
@@ -272,6 +381,16 @@ Hora: 08h do dia 21/12/2026 às 18h do dia 21/12/2026.
 Quantidade de Veículos: 31.
 Pátio: Auto Pátio Ninico.
 Visita ao Pátio: 16 a 17/12/2026 - 09h às 12h e 13h às 16h.
+
+ITAMOGI
+
+Edital nº 1970/2026
+
+Data: 18 a 22/12/2026.
+Hora: 08h do dia 18/12/2026 às 17:30h do dia 22/12/2026.
+Quantidade de Veículos: 19.
+Pátio: Auto Socorro Rabelo.
+Visita ao Pátio: 17/12/2026 - 08h às 12h e 14h às 18h.
 
 JANAÚBA
 
@@ -383,15 +502,45 @@ Quantidade de Veículos: 200.
 Pátio: Pátio de Veículos Brasília de Minas.
 Visita ao Pátio: 09 a 10/12/2026 - 09h às 12h e 13h às 16h.
 
+CAMBUÍ
+
+Edital nº 1909/2026
+
+Data: 14 a 16/12/2026.
+Hora: 08h do dia 14/12/2026 às 17h do dia 16/12/2026.
+Quantidade de Veículos: 72.
+Pátio: Minas Guincho.
+Visita ao Pátio: 10 a 11/12/2026 - 09h às 17h.
+
 ITABIRA - ANULADO
 
-Edital nº 1870/2026 | ANULAÇÃO Edital nº 1870/2026
+Edital nº 1870/2026 | ANULAÇÃO Edital nº 1870/2026
 
 Data: 14 a 18/12/2026.
 Hora: 12h do dia 14/12/2026 às 17h do dia 18/12/2026.
 Quantidade de Veículos: 62.
 Pátio: JH Remoção de Veículos Eirelli.
 Visita ao Pátio: 07 a 11/12/2026 - 09h às 12h e 14h às 17h.
+
+ALÉM PARAÍBA
+
+Edital nº 1855/2026
+
+Data: 11 a 16/12/2026.
+Hora: 09h do dia 11/12/2026 às 17h do dia 16/12/2026.
+Quantidade de Veículos: 20.
+Pátio: Auto Socorro Israel.
+Visita ao Pátio: 07 a 10/12/2026 - 08h às 12h e 14h às 17h.
+
+BARBACENA
+
+Edital nº 2007/2026
+
+Data: 11 a 14/12/2026.
+Hora: 08h do dia 11/12/2026 às 17h do dia 14/12/2026.
+Quantidade de Veículos: 129.
+Pátio: Itajuru de Barbacena.
+Visita ao Pátio: 04/12/2026 - 09h às 17h.
 
 RIO PARDO DE MINAS
 
@@ -412,6 +561,16 @@ Hora: 08h do dia 08/12/2026 às 18h do dia 10/12/2026.
 Quantidade de Veículos: 80.
 Pátio: Auto Socorro Arceburgo.
 Visita ao Pátio: 07/12/2026 - 08h às 12h e 14h às 18h.
+
+POÇOS DE CALDAS
+
+Edital nº 2003/2026
+
+Data: 08/12/2026.
+Hora: 08:30h do dia 08/12/2026 às 17h do dia 08/12/2026.
+Quantidade de Veículos: 48.
+Pátio: Universal.
+Visita ao Pátio: 05 a 07/12/2026 - 09h às 12h e 13h às 16h.
 
 ANDRADAS
 
@@ -435,7 +594,7 @@ Visita ao Pátio: 23 a 27/11/2026 - 08:30h às 12h e 13h às 18h.
 
 BELO HORIZONTE
 
-Edital nº 1977/2026 | Errata Edital nº 1977/2026
+Edital nº 1977/2026 | Errata Edital nº 1977/2026
 
 Data: 03 a 04/12/2026.
 Hora: 08h do dia 03/12/2026 às 18h do dia 04/12/2026.
@@ -475,7 +634,7 @@ Visita ao Pátio: 25 a 26/11/2026 - 09h às 12h e 13h às 16h.
 
 BELO HORIZONTE
 
-Edital nº 1987/2026 | Errata Edital nº 1987/2026
+Edital nº 1987/2026 | Errata Edital nº 1987/2026
 
 Data: 01 a 03/12/2026.
 Hora: 08h do dia 01/12/2026 às 18h do dia 03/12/2026.
@@ -685,10 +844,10 @@ Visita ao Pátio: 19 a 20/11/2026 - 09h às 12h e 13h às 16h.
 
 BELO HORIZONTE
 
-Edital nº 1979/2026
+Edital nº 1979/2026 | Errata Edital nº 1979/2026
 
-Data: 24 a 25/11/2026.
-Hora: 08h do dia 24/11/2026 às 18h do dia 25/11/2026.
+Data: 26 a 27/11/2026.
+Hora: 08h do dia 26/11/2026 às 18h do dia 27/11/2026.
 Quantidade de Veículos: 126.
 Pátio: Bem Guardado.
 Visita ao Pátio: 18 a 19/11/2026 - 09h às 12h e 13h às 16h.
@@ -715,7 +874,7 @@ Visita ao Pátio: 17 a 18/11/2026 - 09h às 12h e 13h às 16h.
 
 ITUIUTABA
 
-Edital nº 1966/2026 | Errata Edital nº 1966/2026
+Edital nº 1966/2026 | Errata Edital nº 1966/2026
 
 Data: 24/11/2026.
 Hora: 08h do dia 24/11/2026 às 17:55h do dia 24/11/2026.
@@ -725,7 +884,7 @@ Visita ao Pátio: 18 a 19/11/2026 - 08h às 17:55h.
 
 BARBACENA - REVOGADO
 
-Edital nº 1911/2026 | REVOGAÇÃO Edital nº 1911/2026
+Edital nº 1911/2026 | REVOGAÇÃO Edital nº 1911/2026
 
 Data: 23 a 25/11/2026.
 Hora: 08h do dia 23/11/2026 às 17h do dia 25/11/2026.
@@ -733,7 +892,7 @@ Quantidade de Veículos: 138.
 Pátio: Itajuru de Barbacena.
 Visita ao Pátio: 19 a 20/11/2026 - 09h às 17h.
 
-BARBACENA
+BARBACENA 
 
 Edital nº 1912/2026
 
@@ -855,7 +1014,7 @@ Visita ao Pátio: 18/11/2026 - 09h às 12h e 14h às 17h.
 
 DIVINÓPOLIS
 
-Edital nº 1928/2026 | Errata Edital nº 1928/2026
+Edital nº 1928/2026 | Errata Edital nº 1928/2026
 
 Data: 18/11/2026.
 Hora: 08h do dia 18/11/2026 às 18h do dia 18/11/2026.
@@ -895,7 +1054,7 @@ Visita ao Pátio: 12 a 13/11/2026 - 08h às 17:55h.
 
 BARÃO DE COCAIS - ANULADO
 
-Edital nº 1865/2026 | ANULAÇÃO Edital nº 1865/2026
+Edital nº 1865/2026 | ANULAÇÃO Edital nº 1865/2026
 
 Data: 16 a 20/11/2026.
 Hora: 12h do dia 16/11/2026 às 17h do dia 20/11/2026.
@@ -1045,7 +1204,7 @@ Visita ao Pátio: 05 a 06/11/2026 - 09h às 12h e 13h às 16h.
 
 ITABIRA - ANULADO
 
-Edital nº 1866/2026 | ANULAÇÃO Edital nº 1866/2026
+Edital nº 1866/2026 | ANULAÇÃO Edital nº 1866/2026
 
 Data: 09 a 13/11/2026.
 Hora: 12h do dia 09/11/2026 às 17h do dia 13/11/2026.
@@ -1055,7 +1214,7 @@ Visita ao Pátio: 02 a 06/11/2026 - 09h às 12h e 14h às 17h.
 
 ITABIRA - ANULADO
 
-Edital nº 1867/2026 | ANULAÇÃO Edital nº 1867/2026
+Edital nº 1867/2026 | ANULAÇÃO Edital nº 1867/2026
 
 Data: 09 a 13/11/2026.
 Hora: 12h do dia 09/11/2026 às 17h do dia 13/11/2026.
@@ -1115,7 +1274,7 @@ Visita ao Pátio: 02 a 03/11/2026 - 09h às 12h e 14h às 17h.
 
 PIUMHI
 
-Edital nº 1907/2026 | Errata Edital nº 1907/2026
+Edital nº 1907/2026 | Errata Edital nº 1907/2026 
 
 Data: 03/11/2026.
 Hora: 08h do dia 03/11/2026 às 17:55h do dia 03/11/2026.
@@ -1152,6 +1311,7 @@ Hora: 08h do dia 03/11/2026 às 18h do dia 09/11/2026.
 Quantidade de Veículos: 292.
 Pátio: Contorno.
 Visita ao Pátio: 27 a 28/10/2026 - 09h às 17h.
+ 
 
 UBERLÂNDIA
 
@@ -1216,7 +1376,7 @@ Visita ao Pátio: 27 a 28/10/2026 - 09h às 12h e 13h às 17h.
 FRUTAL
 
 Edital nº 1804/2026
-
+ 
 Data: 28 a 30/10/2026.
 Hora: 08h do dia 28/10/2026 às 17:00h do dia 30/10/2026.
 Quantidade de Veículos: 124.
@@ -1285,7 +1445,7 @@ Visita ao Pátio: 21 a 23/10/2026 - 08h às 12h e 14h às 18h.
 
 ALFENAS
 
-Edital nº 1940/2026 | Errata Edital nº 1940/2026
+Edital nº 1940/2026 | Errata Edital nº 1940/2026 
 
 Data: 26 a 28/10/2026.
 Hora: 10h do dia 26/10/2026 às 17h do dia 28/10/2026.
@@ -1395,7 +1555,7 @@ Visita ao Pátio: 16 a 19/10/2026 - 08h às 12h e 14h às 17h.
 
 IPATINGA
 
-Edital nº 1668/2026 | Errata Edital nº 1668/2026
+Edital nº 1668/2026 | Errata Edital nº 1668/2026
 
 Data: 20 a 22/10/2026.
 Hora: 08h do dia 20/10/2026 às 18h do dia 22/10/2026.
@@ -1405,7 +1565,7 @@ Visita ao Pátio: 14 a 16/10/2026 - 09h às 12h e 13h às 16h.
 
 JANAÚBA - INSERVÍVEL
 
-Edital nº 1892/2026 | Errata Edital nº 1892/2026
+Edital nº 1892/2026 | Errata Edital nº 1892/2026 
 
 Data: 20 a 22/10/2026.
 Hora: 08h do dia 20/10/2026 às 18h do dia 22/10/2026.
@@ -1416,7 +1576,7 @@ Visita ao Pátio: 13 a 15/10/2026 - 09h às 12h e 13h às 16h.
 JOÃO PINHEIRO
 
 Edital nº 1833/2026
-
+ 
 Data: 20 a 21/10/2026.
 Hora: 08h do dia 20/10/2026 às 18:00h do dia 21/10/2026.
 Quantidade de Veículos: 66.
@@ -1456,7 +1616,7 @@ Visita ao Pátio: 13 a 14/10/2026 - 09h às 12h e 14h às 17h.
 ITAPAGIPE
 
 Edital nº 1842/2026
-
+ 
 Data: 19 a 20/10/2026.
 Hora: 8h do dia 19/10/2026 às 17:00h do dia 20/10/2026.
 Quantidade de Veículos: 54.
@@ -1465,7 +1625,7 @@ Visita ao Pátio: 15 a 16/10/2026 - 09h às 12:00h e 13:30h às 17:00h.
 
 IPATINGA
 
-Edital nº 1656/2026 | Errata Edital nº 1656/2026
+Edital nº 1656/2026 | Errata Edital nº 1656/2026
 
 Data: 19 a 20/10/2026.
 Hora: 08h do dia 19/10/2026 às 18h do dia 20/10/2026.
@@ -1506,7 +1666,7 @@ Visita ao Pátio: 15 a 16/10/2026 - 08h às 17:55h.
 VAZANTE
 
 Edital nº 1828/2026
-
+ 
 Data: 19 a 20/10/2026.
 Hora: 08h do dia 19/10/2026 às 18:00h do dia 20/10/2026.
 Quantidade de Veículos: 63.
@@ -1536,7 +1696,7 @@ Visita ao Pátio: 12 a 15/10/2026 - 09h às 12h e 13h às 17h.
 PARACATU
 
 Edital nº 1827/2026
-
+ 
 Data: 15 a 16/10/2026.
 Hora: 08h do dia 15/10/2026 às 18:00h do dia 16/10/2026.
 Quantidade de Veículos: 68.
@@ -1566,7 +1726,7 @@ Visita ao Pátio: 13 a 14/10/2026 - 08h às 12h e 14h às 17h.
 JOÃO PINHEIRO
 
 Edital nº 1832/2026
-
+ 
 Data: 13 a 15/10/2026.
 Hora: 08h do dia 13/10/2026 às 18:00h do dia 15/10/2026.
 Quantidade de Veículos: 78.
@@ -1576,7 +1736,7 @@ Visita ao Pátio: 09/10/2026 - 09h às 17h.
 PARACATU
 
 Edital nº 1824/2026
-
+ 
 Data: 13 a 14/10/2026.
 Hora: 09h do dia 13/10/2026 às 18:00h do dia 14/10/2026.
 Quantidade de Veículos: 66.
@@ -1646,7 +1806,7 @@ Visita ao Pátio: 08 a 10/10/2026 - 09h às 12h e 13h às 16h.
 CLÁUDIO
 
 Edital nº 1652/2026
-
+ 
 Data: 08 a 09/10/2026.
 Hora: 08h do dia 08/10/2026 às 17:55h do dia 09/10/2026.
 Quantidade de Veículos: 118.
@@ -1656,7 +1816,7 @@ Visita ao Pátio: 01 a 02/10/2026 - 09h às 12h e 14h às 17h.
 PARACATU
 
 Edital nº 1822/2026
-
+ 
 Data: 08 a 09/10/2026.
 Hora: 8h do dia 08/10/2026 às 18:00h do dia 09/10/2026.
 Quantidade de Veículos: 89.
@@ -1666,7 +1826,7 @@ Visita ao Pátio: 07/10/2026 - 09h às 17h.
 ARINOS
 
 Edital nº 1821/2026
-
+ 
 Data: 06/10/2026.
 Hora: 09h do dia 06/10/2026 às 17:00h do dia 06/10/2026.
 Quantidade de Veículos: 56.
@@ -1676,7 +1836,7 @@ Visita ao Pátio: 30/09/2026 - 09h às 17:00h.
 ARINOS
 
 Edital nº 1813/2026
-
+ 
 Data: 05/10/2026.
 Hora: 09h do dia 05/10/2026 às 17:00h do dia 05/10/2026.
 Quantidade de Veículos: 35.
@@ -1686,7 +1846,7 @@ Visita ao Pátio: 02/10/2026 - 09h às 17h.
 BONFINÓPOLIS DE MINAS
 
 Edital nº 1818/2026
-
+ 
 Data: 05/10/2026.
 Hora: 09h do dia 05/10/2026 às 17:00h do dia 05/10/2026.
 Quantidade de Veículos: 29.
@@ -1756,7 +1916,7 @@ Visita ao Pátio: 18/09/2026 - 09h às 17h.
 BOM SUCESSO
 
 Edital nº 1810/2026
-
+ 
 Data: 24/09/2026.
 Hora: 08:30h do dia 24/09/2026 às 17:50h do dia 24/09/2026.
 Quantidade de Veículos: 56.
@@ -1766,7 +1926,7 @@ Visita ao Pátio: 21 a 23/09/2026 - 08:30h às 12:00h e 14h às 17:00h.
 BURITIS
 
 Edital nº 1805/2026
-
+ 
 Data: 24 a 28/09/2026.
 Hora: 08h do dia 24/09/2026 às 18:00h do dia 28/09/2026.
 Quantidade de Veículos: 115.
@@ -1846,7 +2006,7 @@ Visita ao Pátio: 16 a 18/09/2026 - 09h às 12h e 14h às 17h.
 FRUTAL
 
 Edital nº 1803/2026
-
+ 
 Data: 21 a 23/09/2026.
 Hora: 08h do dia 21/09/2026 às 17:00h do dia 23/09/2026.
 Quantidade de Veículos: 99.
@@ -1866,7 +2026,7 @@ Visita ao Pátio: 18/09/2026 - 09h às 17h.
 UNAÍ
 
 Edital nº 1791/2026
-
+ 
 Data: 21 a 22/09/2026.
 Hora: 09h do dia 21/09/2026 às 17:00h do dia 22/09/2026.
 Quantidade de Veículos: 40.
@@ -1876,7 +2036,7 @@ Visita ao Pátio: 18/09/2026 - 09h às 17h.
 ITURAMA
 
 Edital nº 1689/2026
-
+ 
 Data: 18 a 21/09/2026.
 Hora: 08h do dia 18/09/2026 às 18:00h do dia 21/09/2026.
 Quantidade de Veículos: 66.
@@ -1916,7 +2076,7 @@ Visita ao Pátio: 14 a 15/09/2026 - 09h às 12h e 13h às 16h.
 UNAÍ
 
 Edital nº 1787/2026
-
+ 
 Data: 16 a 18/09/2026.
 Hora: 09h do dia 16/09/2026 às 17:00h do dia 18/09/2026.
 Quantidade de Veículos: 42.
@@ -1926,7 +2086,7 @@ Visita ao Pátio: 11/09/2026 - 09h às 17h.
 CURVELO
 
 Edital nº 1795/2026
-
+ 
 Data: 15 a 16/09/2026.
 Hora: 08h do dia 15/09/2026 às 17h do dia 16/09/2026.
 Quantidade de Veículos: 67.
@@ -1976,7 +2136,7 @@ Visita ao Pátio: 10 a 11/09/2026 - 09h às 12h e 14h às 17h.
 BARBACENA
 
 Edital nº 1812/2026
-
+ 
 Data: 14 a 18/09/2026.
 Hora: 08h do dia 14/09/2026 às 17:00h do dia 18/09/2026.
 Quantidade de Veículos: 53.
@@ -2046,7 +2206,7 @@ Visita ao Pátio: 24 a 25/08/2026 - 09h às 12h e 13h às 16h.
 UNAÍ
 
 Edital nº 1789/2026
-
+ 
 Data: 14 a 15/09/2026.
 Hora: 09h do dia 14/09/2026 às 17:00h do dia 15/09/2026.
 Quantidade de Veículos: 44.
@@ -2056,14 +2216,14 @@ Visita ao Pátio: 11/09/2026 - 09h às 17h.
 CARANGOLA
 
 Edital nº 1788/2026
-
+ 
 Data: 11 a 14/09/2026.
 Hora: 08h do dia 11/09/2026 às 17:00h do dia 14/09/2026.
 Quantidade de Veículos: 54.
 Pátio: Jagua LTDA.
 Visita ao Pátio: 03 a 04/09/2026 - 09h às 17h.
 
-ESTRELA DO SUL
+ESTRELA DO SUL 
 
 Edital nº 1712/2026
 
@@ -2093,7 +2253,7 @@ Quantidade de Veículos: 39.
 Pátio: Auto Socorro MWM.
 Visita ao Pátio: 02 a 03/09/2026 - 09h às 12h e 13h às 16h.
 
-VIÇOSA
+VIÇOSA 
 
 Edital nº 1782/2026
 
@@ -2123,7 +2283,7 @@ Quantidade de Veículos: 37.
 Pátio: Auto Socorro Gomes.
 Visita ao Pátio: 08 a 09/09/2026 - 09h às 12h e 14h às 17h.
 
-ARCOS
+ARCOS 
 
 Edital nº 1733/2026
 
@@ -2153,7 +2313,7 @@ Quantidade de Veículos: 188.
 Pátio: Auto Socorro Vilela Ltda.
 Visita ao Pátio: 31/08 a 01/09/2026 - 09h às 12h e 13h às 16h.
 
-PONTE NOVA
+PONTE NOVA 
 
 Edital nº 1823/2026
 
@@ -2166,7 +2326,7 @@ Visita ao Pátio: 31/08 a 01/09/2026 - 08h às 12h e 13h às 17h.
 SANTO ANTÔNIO DO MONTE
 
 Edital nº 1826/2026
-
+ 
 Data: 09 a 10/09/2026.
 Hora: 08h do dia 09/09/2026 às 17:00h do dia 10/09/2026.
 Quantidade de Veículos: 20.
@@ -2223,7 +2383,7 @@ Quantidade de Veículos: 212.
 Pátio: Logiserv.
 Visita ao Pátio: 31/08 a 01/09/2026 - 09h às 12h e 13h às 16h.
 
-CARMO DA CACHOEIRA
+CARMO DA CACHOEIRA 
 
 Edital nº 1562/2026
 
@@ -2495,7 +2655,7 @@ Visita ao Pátio: 19 a 20/08/2026 - 09h às 12h e 13h às 16h.
 
 NOVA LIMA - REVOGADO
 
-Edital nº 1724/2026 | REVOGAÇÃO Edital nº 1724/2026
+Edital nº 1724/2026 | REVOGAÇÃO Edital nº 1724/2026 
 
 Data: 25/08/2026.
 Hora: 08h do dia 25/08/2026 às 18h do dia 25/08/2026.
@@ -2515,7 +2675,7 @@ Visita ao Pátio: 20 a 21/08/2026 - 09h às 12h e 13h às 16h.
 
 BELO HORIZONTE - INSERVÍVEL
 
-Edital nº 1493/2026 | Errata Edital nº 1493/2026 | Errata Edital nº 1493/2026
+Edital nº 1493/2026 | Errata Edital nº 1493/2026 | Errata Edital nº 1493/2026 
 
 Data: 24/08/2026.
 Hora: 10h do dia 24/08/2026 às 12h do dia 24/08/2026.
@@ -2523,7 +2683,7 @@ Quantidade de Veículos: 478.
 Pátio: Novo BH.
 Visita ao Pátio: 19 a 20/08/2026 - 09h às 12h e 13h às 16h.
 
-BELO HORIZONTE
+BELO HORIZONTE 
 
 Edital nº 1749/2026
 
@@ -2605,7 +2765,7 @@ Visita ao Pátio: 17 a 18/08/2026 - 09h às 12h e 13h às 16h.
 
 BELO HORIZONTE - INSERVÍVEL
 
-Edital nº 1492/2026 | Errata Edital nº 1492/2026 | Errata Edital nº 1492/2026
+Edital nº 1492/2026 | Errata Edital nº 1492/2026 | Errata Edital nº 1492/2026 
 
 Data: 19/08/2026.
 Hora: 13h do dia 19/08/2026 às 15h do dia 19/08/2026.
@@ -2653,7 +2813,7 @@ Quantidade de Veículos: 2.
 Pátio: Auto Socorro Cardoso.
 Visita ao Pátio: 18/08/2026 - 13h às 17h.
 
-BELO HORIZONTE
+BELO HORIZONTE 
 
 Edital nº 1349/2025
 
@@ -2695,7 +2855,7 @@ Visita ao Pátio: 10 a 11/08/2026 - 09h às 12h e 13h às 16h.
 
 BELO HORIZONTE - INSERVÍVEL
 
-Edital nº 1496/2026 | Errata Edital nº 1496/2026 | Errata Edital nº 1496/2026
+Edital nº 1496/2026 | Errata Edital nº 1496/2026 | Errata Edital nº 1496/2026 
 
 Data: 17/08/2026.
 Hora: 10h do dia 17/08/2026 às 12h do dia 17/08/2026.
@@ -2705,7 +2865,7 @@ Visita ao Pátio: 13 a 14/08/2026 - 09h às 12h e 13h às 16h.
 
 BELO HORIZONTE - INSERVÍVEL
 
-Edital nº 1498/2026 | Errata Edital nº 1498/2026 | Errata Edital nº 1498/2026
+Edital nº 1498/2026 | Errata Edital nº 1498/2026 | Errata Edital nº 1498/2026
 
 Data: 17/08/2026.
 Hora: 13h do dia 17/08/2026 às 15h do dia 17/08/2026.
@@ -2713,7 +2873,7 @@ Quantidade de Veículos: 395.
 Pátio: Jatobá.
 Visita ao Pátio: 12 a 13/08/2026 - 09h às 12h e 13h às 16h.
 
-BELO HORIZONTE
+BELO HORIZONTE 
 
 Edital nº 1736/2026
 
@@ -2775,7 +2935,7 @@ Visita ao Pátio: 10 a 18/08/2026 - 09h às 12h e 13h às 17h.
 
 BELO HORIZONTE - INSERVÍVEL
 
-Edital nº 1495/2026 | Errata Edital nº 1495/2026 | Errata Edital nº 1495/2026
+Edital nº 1495/2026 | Errata Edital nº 1495/2026 | Errata Edital nº 1495/2026 
 
 Data: 13/08/2026.
 Hora: 10h do dia 13/08/2026 às 12h do dia 13/08/2026.
@@ -2795,7 +2955,7 @@ Visita ao Pátio: 10 a 12/08/2026 - 09h às 12h e 14h às 17h.
 
 BELO HORIZONTE - INSERVÍVEL
 
-Edital nº 1497/2026 | Errata Edital nº 1497/2026 | Errata Edital nº 1497/2026
+Edital nº 1497/2026 | Errata Edital nº 1497/2026 | Errata Edital nº 1497/2026 
 
 Data: 12/08/2026.
 Hora: 13h do dia 12/08/2026 às 15h do dia 12/08/2026.
@@ -2803,7 +2963,7 @@ Quantidade de Veículos: 219.
 Pátio: Logiguarda Ltda.
 Visita ao Pátio: 10 a 11/08/2026 - 09h às 12h e 13h às 16h.
 
-BELO HORIZONTE
+BELO HORIZONTE 
 
 Edital nº 1768/2026
 
@@ -2815,7 +2975,7 @@ Visita ao Pátio: 06 a 07/08/2026 - 09h às 12h e 13h às 16h.
 
 BELO HORIZONTE - INSERVÍVEL
 
-Edital nº 1781/2026 | Errata Edital nº 1781/2026 | Errata Edital nº 1781/2026
+Edital nº 1781/2026 | Errata Edital nº 1781/2026 | Errata Edital nº 1781/2026 
 
 Data: 12/08/2026.
 Hora: 10h do dia 12/08/2026 às 12h do dia 12/08/2026.
@@ -3583,7 +3743,7 @@ Quantidade de Veículos: 34.
 Pátio: Auto Socorro São José Ltda.
 Visita ao Pátio: 30/05/2026 - 09h às 12h e 13h às 16h.
 
-BOM DESPACHO
+BOM DESPACHO 
 
 Edital nº 1606/2026
 
@@ -3663,7 +3823,7 @@ Quantidade de Veículos: 49.
 Pátio: Socorro Exclusiva.
 Visita ao Pátio: 23/05/2026 - 09h às 12h e 13h às 16h.
 
-EXTREMA
+EXTREMA 
 
 Edital nº 1597/2026
 
@@ -3813,7 +3973,7 @@ Quantidade de Veículos: 40.
 Pátio: Estacionamento e Reboque Padre Vitor.
 Visita ao Pátio: 15/05/2026 - 08h às 12h e 14h às 17h.
 
-ITANHANDU
+ITANHANDU 
 
 Edital nº 1561/2026
 
@@ -3943,7 +4103,7 @@ Quantidade de Veículos: 44.
 Pátio: Auto Socorro Ricardo.
 Visita ao Pátio: 30/04 a 01/05/2026 - 09h às 17h.
 
-PITANGUI
+PITANGUI 
 
 Edital nº 1500/2026
 
@@ -4003,7 +4163,7 @@ Quantidade de Veículos: 32.
 Pátio: Garroni Reboque.
 Visita ao Pátio: 30/04/2026 - 09h às 12h e 14h às 17h.
 
-PARAISÓPOLIS
+PARAISÓPOLIS 
 
 Edital nº 1510/2026
 
@@ -4613,7 +4773,7 @@ Quantidade de Veículos: 133.
 Pátio: Real Pátio.
 Visita ao Pátio: 26 a 27/03/2026 - 09h às 12h e 13h às 17:30h.
 
-TURMALINA
+TURMALINA 
 
 Edital nº 1345/2025
 
@@ -4703,7 +4863,7 @@ Quantidade de Veículos: 90.
 Pátio: Auto Socorro Huay Ltda.
 Visita ao Pátio: 16 a 18/03/2026 - 09h às 12h e 14h às 17h.
 
-SÃO SEBASTIÃO DO PARAÍSO
+SÃO SEBASTIÃO DO PARAÍSO 
 
 Edital nº 1439/2026
 
@@ -4713,7 +4873,7 @@ Quantidade de Veículos: 31.
 Pátio: Brutus Guincho.
 Visita ao Pátio: 16/03/2026 - 08h às 12h e 14h às 18h.
 
-SÃO SEBASTIÃO DO PARAÍSO
+SÃO SEBASTIÃO DO PARAÍSO 
 
 Edital nº 1440/2026
 
@@ -4735,7 +4895,7 @@ Visita ao Pátio: 11 a 13/03/2026 - 08h às 11:30h e 13h às 17h.
 
 BELO HORIZONTE
 
-Edital nº 1431/2026 | Errata Edital nº 1431/2026
+Edital nº 1431/2026 | Errata Edital nº 1431/2026
 
 Data: 12 a 13/03/2026.
 Hora: 08h do dia 12/03/2026 às 18h do dia 13/03/2026.
@@ -4753,7 +4913,7 @@ Quantidade de Veículos: 22.
 Pátio: Auto Socorro Medina.
 Visita ao Pátio: 09 a 10/03/2026 - 09h às 17h.
 
-TEÓFILO OTONI
+TEÓFILO OTONI 
 
 Edital nº 1448/2026
 
@@ -4773,7 +4933,7 @@ Quantidade de Veículos: 42.
 Pátio: Auto Socorro Padre Paraíso.
 Visita ao Pátio: 05 a 06/03/2026 - 09h às 17h.
 
-BELO HORIZONTE
+BELO HORIZONTE 
 
 Edital nº 1348/2025
 
@@ -4803,7 +4963,7 @@ Quantidade de Veículos: 71.
 Pátio: Auto Chapolin.
 Visita ao Pátio: 05 a 06/03/2026 - 09h às 17h.
 
-TRÊS PONTAS
+TRÊS PONTAS 
 
 Edital nº 1449/2026
 
@@ -4833,7 +4993,7 @@ Quantidade de Veículos: 77.
 Pátio: Cassia Parking Deposito de Veículos.
 Visita ao Pátio: 03 a 04/03/2026 - 08h às 17:55h.
 
-ALMENARA
+ALMENARA 
 
 Edital nº 1428/2026
 
@@ -4843,7 +5003,7 @@ Quantidade de Veículos: 73.
 Pátio: Resgate Almenara.
 Visita ao Pátio: 02 a 03/03/2026 - 09h às 17h.
 
-CAMPOS ALTOS
+CAMPOS ALTOS 
 
 Edital nº 1392/2025
 
@@ -4863,7 +5023,7 @@ Quantidade de Veículos: 113.
 Pátio: Socorro Leste.
 Visita ao Pátio: 03 a 05/03/2026 - 08h às 12h e 14h às 17h.
 
-JEQUITINHONHA
+JEQUITINHONHA 
 
 Edital nº 1447/2026
 
@@ -4893,7 +5053,7 @@ Quantidade de Veículos: 40.
 Pátio: Estacionamento e Reboque Varginha.
 Visita ao Pátio: 27/02/2026 - 09h às 12h e 14h às 17h.
 
-ARAÇUAÍ
+ARAÇUAÍ 
 
 Edital nº 1425/2026
 
@@ -4923,7 +5083,7 @@ Quantidade de Veículos: 34.
 Pátio: Socorro Nova Serrana.
 Visita ao Pátio: 01/03/2026 - 09h às 12h e 13h às 16h.
 
-ALMENARA
+ALMENARA 
 
 Edital nº 1427/2026
 
@@ -4975,13 +5135,13 @@ Visita ao Pátio: 23 a 24/02/2026 - 09h às 17h.
 
 RIO PARDO DE MINAS
 
-Edital nº 1369/2025 | Errata Edital nº 1369/2025
+Edital nº 1369/2025 | Errata Edital nº 1369/2025
 
 Data: 25 a 26/02/2026.
 Hora: 08h do dia 25/02/2026 às 18h do dia 26/02/2026.
 Quantidade de Veículos: 43.
 Pátio: Garagem e Reboque Garra de Tigre.
-Visita ao Pátio: 23 a 24/02/2026 - 09h às 12h e 13h às 16h.
+Visita ao Pátio: 23 a 24/02/2026 - 09h às 12h e 13h às 16h.
 
 SETE LAGOAS
 
@@ -5013,7 +5173,7 @@ Quantidade de Veículos: 16.
 Pátio: Socorro Auto Chico.
 Visita ao Pátio: 22/02/2026 - 09h às 12h e 13h às 16h.
 
-PARAGUAÇU
+PARAGUAÇU 
 
 Edital nº 1324/2025
 
@@ -5083,7 +5243,7 @@ Quantidade de Veículos: 80.
 Pátio: Socorro MR.
 Visita ao Pátio: 15/02/2026 - 09h às 12h e 13h às 16h.
 
-BELO HORIZONTE
+BELO HORIZONTE 
 
 Edital nº 1351/2025
 
@@ -5143,7 +5303,7 @@ Quantidade de Veículos: 34.
 Pátio: Socorro Serranense.
 Visita ao Pátio: 08/02/2026 - 09h às 12h e 13h às 16h.
 
-BELO HORIZONTE
+BELO HORIZONTE 
 
 Edital nº 1353/2025
 
@@ -5173,7 +5333,7 @@ Quantidade de Veículos: 253.
 Pátio: Real Patio.
 Visita ao Pátio: 02 a 03/02/2026 - 08:30h às 12h e 13h às 17h.
 
-POUSO ALEGRE
+POUSO ALEGRE 
 
 Edital nº 1378/2025
 
@@ -5273,7 +5433,7 @@ Quantidade de Veículos: 115.
 Pátio: JS Serviços de Reboque e Estacionamento.
 Visita ao Pátio: 19 a 23/01/2026 - 08h às 12h e 13h às 17h.
 
-UBERLÂNDIA
+UBERLÂNDIA 
 
 Edital nº 1233/2025
 
@@ -5313,7 +5473,7 @@ Quantidade de Veículos: 48.
 Pátio: Pátio de Remoção e Guarda de Veículos Porteirinha.
 Visita ao Pátio: 19 a 20/01/2026 - 09h às 12h e 13h às 16h.
 
-VARGINHA
+VARGINHA 
 
 Edital nº 1304/2025
 
@@ -5323,7 +5483,7 @@ Quantidade de Veículos: 134.
 Pátio: Auto Socorro Bom Pastor.
 Visita ao Pátio: 20/01/2026 - 09h às 12h e 14h às 17h.
 
-PITANGUI
+PITANGUI 
 
 Edital nº 1376/2025
 
@@ -5343,7 +5503,7 @@ Quantidade de Veículos: 56.
 Pátio: MG Reboque.
 Visita ao Pátio: 15 a 16/01/2026 - 08h às 12h e 13h às 17h.
 
-CARMO DO PARANAÍBA
+CARMO DO PARANAÍBA 
 
 Edital nº 1401/2025
 
@@ -5363,7 +5523,7 @@ Quantidade de Veículos: 131.
 Pátio: Pátio de Veículos Jaíba.
 Visita ao Pátio: 15 a 16/01/2026 - 09h às 12h e 13h às 16h.
 
-LAGOA DA PRATA
+LAGOA DA PRATA 
 
 Edital nº 1219/2025
 
@@ -5468,12 +5628,12 @@ PATOS DE MINAS
 Edital nº 1284/2025
 
 Data: 12 a 15/01/2026.
-Hora: 09h do dia 12/01/2026 às 17:10h do dia 15/01/2026.
+Hora: 09h do dia 12/01/2026 às 17:10h do dia 15/01/2026.
 Quantidade de Veículos: 294.
 Pátio: Pátio de Veículos Patense.
 Visita ao Pátio: 05 a 09/01/2026 - 09h às 12h e 13h às 17h.
 
-PEDRA AZUL
+PEDRA AZUL 
 
 Edital nº 1303/2025
 
@@ -5493,7 +5653,7 @@ Quantidade de Veículos: 108.
 Pátio: Pirapora Remoção e Guarda de Veículos Ltda.
 Visita ao Pátio: 05 a 09/01/2026 - 08h às 12h e 14h às 17h.
 
-CURVELO
+CURVELO 
 
 Edital nº 1280/2025
 
@@ -5524,9 +5684,11 @@ Pátio: Daniel Guincho.
 Visita ao Pátio: 17 a 19/12/2025 - 09h às 17h.
 
 Qualquer dúvida sobre o serviço, acesse o Fale Conosco.
-DEPARTAMENTO ESTADUAL DE TRÂNSITO - DETRAN/MG
-Rod. Papa João Paulo II, nº 4001 3º andar - Edifício Gerais
-Bairro Serra Verde, CEP 31.630-901 Belo Horizonte/MG
+DEPARTAMENTO ESTADUAL DE TRÂNSITO - DETRAN/MG 
+Rod. Papa João Paulo II, nº 4001 3º andar - Edifício Gerais
+Bairro Serra Verde, CEP 31.630-901 Belo Horizonte/MG
 
 Desenvolvido por PRODEMGE
+
+
 

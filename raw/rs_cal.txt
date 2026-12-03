@@ -1,5 +1,5 @@
 Entrar gov.br
-CALENDÁRIO DE LEILÕES
+CALENDÁRIO DE LEILÕES 
 Voltar
 
 Coordenadoria de Leilões - DETRAN/RS
@@ -12,40 +12,6 @@ Leilões Administrativos de veículos, sucatas e resíduos metálicos do DETRAN/
 
 Confirmados
 Previstos
-
-Edital EMAV: 0041/2026 (conforme Portarias nº 249 e 234/2022)
-
-Veículos/Sucatas: 469
-
-Data do Leilão: 02/12/2026 10:00:00
-
-Local do Leilão: https://www.leilaobutia.com.br/
-
-Visitação Pública: Nos quatro dias úteis que antecedem o leilão, das 09 às 17h.
-
-Leiloeiro Oficial: MANOEL LUIZ NEVES VELHO
-
-Credenciados
-
-CRD00258 - GUINCHOS SÃO CRISTOVÃO
-
-Cidade: PORTO ALEGRE
-
-Telefone(s): (51) 33673133, (51) 33815245, (51) 980332437, (51) 997031736
-
-CRD00259 - CRD AUTOTECH
-
-Cidade: PORTO ALEGRE
-
-Telefone(s): (51) 981493338
-
-CRD00260 - KREFEI RESGATE LTDA
-
-Cidade: PORTO ALEGRE
-
-Telefone(s): (51) 33811023
-
-Abrir Edital
 
 Edital EMAV: 0042/2026 (conforme Portarias nº 249 e 234/2022)
 
@@ -83,7 +49,7 @@ Abrir Edital
 
 Edital EMAV: 0043/2026 (conforme Portarias nº 249 e 234/2022)
 
-Veículos/Sucatas: 407
+Veículos/Sucatas: 406
 
 Data do Leilão: 16/12/2026 10:00:00
 
